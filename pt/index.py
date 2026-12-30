@@ -47,6 +47,7 @@ SCRIPTS = (
     "spar.py",
     "staples.py",
     "starbucks.py",
+    "stcp.py",
     "synlab.py",
     "telpark.py",
     "turiscar.py",
